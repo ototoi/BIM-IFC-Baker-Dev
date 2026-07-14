@@ -1,0 +1,6 @@
+[submodule "pe-ke-azuma"]
+	path = pe-ke-azuma
+	url = git@github.com:pfnet/pe-ke-azuma.git
+[submodule "bim-ifc-baker"]
+	path = bim-ifc-baker
+	url = git@github.com:pfn-3d-scan/bim-ifc-baker.git
